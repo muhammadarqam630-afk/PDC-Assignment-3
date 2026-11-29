@@ -199,3 +199,32 @@ To maintain consistency between Eclipse compilation and external MPJ execution, 
 10. Apply the changes and rebuild the project.
 
 Java 17 was subsequently used successfully for compiling, executing and debugging MPJ Express applications.
+## Multicore Execution Configuration
+
+The MPJExpress Application configuration was used to execute HelloMPJ with four MPI ranks.
+
+### Configuration Procedure
+
+1. Open Run > Run Configurations.
+2. Create an MPJExpress Application configuration.
+3. Select PDC_Assignment3 as the project.
+4. Select HelloMPJ as the main class.
+5. Open the MPJ Parameters tab.
+6. Specify the MPJ Express installation directory.
+7. Set the number of processes to 4.
+8. Select multicore as the communication device.
+9. Select Java 17 as the execution runtime.
+10. Apply the configuration and execute the application.
+
+### Configuration Parameters
+
+| Parameter | Value |
+|---|---|
+| Project | PDC_Assignment3 |
+| Main Class | HelloMPJ |
+| MPJ_HOME | C:\mpj-v0_44\mpj-v0_44 |
+| Number of Processes | 4 |
+| Device | multicore |
+| Java Runtime | Java 17 |
+
+Multicore mode allows multiple logical MPI ranks to execute as threads within a shared JVM on a single computer.
