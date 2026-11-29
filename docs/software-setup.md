@@ -121,3 +121,46 @@ MPJ Express was installed in the following directory:
 `C:\mpj-v0_44\mpj-v0_44`
 
 The output confirmed that the MPJ_HOME environment variable was configured correctly and pointed to the intended MPJ Express installation.
+## Windows Path Configuration
+
+The Windows Path environment variable allows executable programs and scripts to be accessed from Command Prompt without entering their complete installation paths.
+
+### Initial Problem
+
+Although the MPJ_HOME environment variable was configured correctly, Windows could not locate the MPJ launcher.
+
+The following command was executed:
+
+`where mpjrun.bat`
+
+The system returned:
+
+`INFO: Could not find files for the given pattern(s).`
+
+This indicated that the MPJ launcher was not accessible through the current Windows Path configuration.
+
+### Troubleshooting Procedure
+
+1. Open Windows System Properties using sysdm.cpl.
+2. Navigate to Advanced and select Environment Variables.
+3. Select the Path variable.
+4. Add the following entry:
+
+`%MPJ_HOME%\bin`
+
+5. Save the environment variable configuration.
+6. Close the existing Command Prompt window.
+7. Open a new Command Prompt window.
+8. Execute the launcher verification command again.
+
+### Successful Verification
+
+The following command was executed:
+
+`where mpjrun.bat`
+
+The system returned:
+
+`C:\mpj-v0_44\mpj-v0_44\bin\mpjrun.bat`
+
+The result confirmed that the Windows Path configuration issue was resolved and that MPJ Express could be launched directly through Command Prompt.
