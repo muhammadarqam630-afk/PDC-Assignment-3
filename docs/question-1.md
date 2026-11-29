@@ -156,3 +156,26 @@ A Java project named PDC_Assignment3 was created in Eclipse IDE to implement and
 The src directory contains Java source files, while the bin directory contains compiled Java class files.
 
 The module-info.java file was removed to maintain a non-modular Java project suitable for the legacy MPJ Express library.
+## MPJ Library Integration
+
+The MPJ Express library was integrated into the Eclipse Java project to provide access to MPI communication functions.
+
+### Configuration Procedure
+
+1. Right-click PDC_Assignment3 in Package Explorer.
+2. Select Properties.
+3. Open Java Build Path.
+4. Select the Libraries tab.
+5. Select Classpath.
+6. Click Add External JARs.
+7. Navigate to the MPJ Express library directory.
+8. Select mpj.jar.
+9. Apply and save the configuration.
+
+### Library Location
+
+`C:\mpj-v0_44\mpj-v0_44\lib\mpj.jar`
+
+The mpj.jar and its associated log4j-1.2.11.jar dependency appeared under Referenced Libraries.
+
+Successful integration allowed the Java application to import mpi.MPI and access the MPJ communication methods.
