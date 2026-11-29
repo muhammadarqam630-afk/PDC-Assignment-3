@@ -92,3 +92,32 @@ Multiple Java versions were available in Eclipse, including Java 17, Java 21 and
 
 The existing Java 17 installation was registered in Eclipse, and the project compiler compliance level was configured accordingly.
 
+## MPJ_HOME Environment Variable Configuration
+
+The MPJ_HOME environment variable identifies the installation directory of MPJ Express. It allows the MPJ runtime and associated scripts to locate the required libraries, configuration files and execution components.
+
+### Installation Directory
+
+MPJ Express was installed in the following directory:
+
+`C:\mpj-v0_44\mpj-v0_44`
+
+### Configuration Procedure
+
+1. Open the Windows Run dialog using Windows + R.
+2. Enter sysdm.cpl and press Enter.
+3. Open the Advanced tab.
+4. Select Environment Variables.
+5. Create or configure the MPJ_HOME environment variable.
+6. Set its value to the MPJ Express installation directory.
+7. Save the configuration.
+
+### Verification Command
+
+`echo %MPJ_HOME%`
+
+### Actual Result
+
+`C:\mpj-v0_44\mpj-v0_44`
+
+The output confirmed that the MPJ_HOME environment variable was configured correctly and pointed to the intended MPJ Express installation.
