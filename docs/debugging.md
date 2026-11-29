@@ -100,3 +100,17 @@ mpjrun.bat -np 4 -dev multicore -debug 8000 HelloMPJ
 ```
 
 Eclipse attached using Remote MPJExpress Application, Multicore, localhost, port 8000. The selected rank displayed rank 2, size 4 and value 12 at line 16. Application output appeared in CMD rather than the Eclipse Console.
+
+
+## Distributed-Memory Debugging
+
+The cluster was launched with `mpjrun.bat -np 4 -dev niodev -debug 8000 HelloMPJ`. The generated configuration file at `C:\Users\arqam\mpjdev.conf` was selected in the Remote MPJExpress Application distributed-memory configuration. Eclipse attached to four separate JVMs and stopped each application thread at line 16.
+
+| Port | Rank | Size | Value |
+|---|---:|---:|---:|
+| 8000 | 0 | 4 | 10 |
+| 8002 | 1 | 4 | 11 |
+| 8004 | 2 | 4 | 12 |
+| 8006 | 3 | 4 | 13 |
+
+Unlike multicore mode, each rank was inspected through a separate JVM connection. All JVMs were on the same physical computer.
