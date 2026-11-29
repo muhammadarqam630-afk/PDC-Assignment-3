@@ -69,3 +69,8 @@ This helps verify the independent calculations performed by the participating MP
 ## Local Application Debugging
 
 HelloMPJ was launched from Eclipse with debugging enabled on port 8000. A Remote Java Application configuration attached to localhost using Standard (Socket Attach). Several MPI rank threads stopped at line 16. Selecting a suspended HelloMPJ.main stack frame exposed its variables in the Debug Perspective.
+
+
+## Individual MPI Rank Inspection
+
+The selected Thread [1] displayed rank = 3, size = 4 and value = 13. Its expected result was 26. Java thread names therefore should not be assumed to match MPI ranks; the rank variable identifies the actual MPI process.
