@@ -41,4 +41,26 @@ This output confirmed that the Java Virtual Machine had opened a debugging socke
 
 
 The application could subsequently be inspected through Eclipse by attaching a debugger to localhost on port 8000.
+## Breakpoint Configuration
+
+A breakpoint temporarily suspends program execution at a selected source code statement.
+
+A breakpoint was placed on line 16 of HelloMPJ.java.
+
+```java
+int result = doubleValue(value);
+```
+
+### Procedure
+
+1. Open HelloMPJ.java in Eclipse.
+2. Locate line 16.
+3. Double-click the left editor margin beside the line number.
+4. Verify that the breakpoint marker appears.
+5. Launch the MPJ application with debugging enabled.
+6. Attach the debugger to the running application.
+
+The breakpoint allows the programmer to inspect the MPI rank, communicator size and local value before the multiplication operation is completed.
+
+This helps verify the independent calculations performed by the participating MPI ranks.
 
