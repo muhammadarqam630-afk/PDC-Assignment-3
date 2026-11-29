@@ -137,3 +137,22 @@ Reinstallation of Eclipse or MPJ Express was not required.
 ### Final Result
 
 The Eclipse development environment was successfully prepared for multicore execution, remote JVM attachment and distributed-memory debugging using MPJ Express.
+## Java Project Creation
+
+A Java project named PDC_Assignment3 was created in Eclipse IDE to implement and test MPJ Express applications.
+
+### Project Location
+
+`C:\PDC-Assignment-3\workspace\PDC_Assignment3`
+
+### Configuration Procedure
+
+1. Open Eclipse IDE.
+2. Select File > New > Java Project.
+3. Enter PDC_Assignment3 as the project name.
+4. Configure separate directories for source code and compiled classes.
+5. Complete the project creation wizard.
+
+The src directory contains Java source files, while the bin directory contains compiled Java class files.
+
+The module-info.java file was removed to maintain a non-modular Java project suitable for the legacy MPJ Express library.
