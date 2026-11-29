@@ -96,3 +96,44 @@ Possible causes included:
 - Compatibility differences between the legacy MPJ debugger and the newer Eclipse installation.
 
 The next troubleshooting step was to refresh the Eclipse plugin cache and use an alternative plugin installation directory before considering the installation of an older Eclipse version.
+## Resolution of MPJ Debugger Integration Issue
+
+The debugger recognition issue was resolved by refreshing the Eclipse plugin cache and using the dropins directory as an alternative plugin installation location.
+
+### Troubleshooting Procedure
+
+1. Eclipse IDE was closed completely.
+2. The Eclipse installation directory was located.
+3. The debugger plugin installation was checked.
+4. The dropins directory was used for manual plugin integration.
+5. Command Prompt was opened.
+6. The working directory was changed to the Eclipse installation directory.
+7. Eclipse was launched with plugin cache refresh and console logging options.
+
+### Execution Commands
+
+`cd /d "C:\Users\arqam\eclipse\java-2026-09\eclipse"`
+
+`eclipse.exe -clean -consoleLog`
+
+### Command Explanation
+
+The -clean parameter instructs Eclipse to refresh its cached plugin and runtime configuration information.
+
+The -consoleLog parameter enables console logging, which can assist in identifying plugin initialization and compatibility problems.
+
+### Successful Verification
+
+After applying the troubleshooting procedure, the Run Configurations window was opened again.
+
+The MPJExpress Application option was successfully displayed.
+
+The Debug Configurations window also provided the Remote MPJExpress Application option for remote debugging.
+
+This confirmed that Eclipse recognized the MPJ debugger plugin and that the plugin integration issue had been resolved.
+
+Reinstallation of Eclipse or MPJ Express was not required.
+
+### Final Result
+
+The Eclipse development environment was successfully prepared for multicore execution, remote JVM attachment and distributed-memory debugging using MPJ Express.
