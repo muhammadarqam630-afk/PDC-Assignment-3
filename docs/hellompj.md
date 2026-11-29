@@ -45,4 +45,37 @@ Each process identifies its MPI rank, calculates a rank-dependent integer and pa
 
 
 The application provides a simple example for understanding parallel execution and debugging individual MPI ranks.
+## MPI Rank and Communicator Size
 
+### Rank Identification
+
+The current MPI process is identified using:
+
+`int rank = MPI.COMM_WORLD.Rank();`
+
+When four processes participate in MPI_COMM_WORLD, the assigned ranks are 0, 1, 2 and 3.
+
+### Communicator Size
+
+The total number of participating MPI processes is obtained using:
+
+`int size = MPI.COMM_WORLD.Size();`
+
+For the four-process execution, every rank obtains a communicator size of 4.
+
+### Rank-Dependent Computation
+
+Each process calculates its own value using:
+
+`int value = rank + 10;`
+
+The value is then multiplied by two through the doubleValue method.
+
+| Rank | Size | Original Value | Calculated Result |
+|---|---|---|---|
+| 0 | 4 | 10 | 20 |
+| 1 | 4 | 11 | 22 |
+| 2 | 4 | 12 | 24 |
+| 3 | 4 | 13 | 26 |
+
+Although all processes execute the same Java program, their individual rank values allow them to perform different calculations. This demonstrates the Single Program, Multiple Data programming model.
