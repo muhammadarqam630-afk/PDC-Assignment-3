@@ -228,3 +228,16 @@ The MPJExpress Application configuration was used to execute HelloMPJ with four 
 | Java Runtime | Java 17 |
 
 Multicore mode allows multiple logical MPI ranks to execute as threads within a shared JVM on a single computer.
+
+
+## Working Directory Configuration and Conclusion
+
+The explicit working-directory test used:
+
+```cmd
+mpjrun.bat -np 4 -dev niodev -wdir "C:\PDC-Assignment-3\workspace\PDC_Assignment3\bin" HelloMPJ
+```
+
+The -wdir option specifies the directory used for application execution. The remaining stepping, resume and working-directory exercises were reported complete by the student; individual final outputs were not independently reviewed here.
+
+Question 1 established a working Java 17 and MPJ Express 0.44 environment, including multicore execution, socket attachment, remote MPJ debugging, daemon administration and distributed-memory debugging with four separate JVMs on localhost. Screenshot evidence must be maintained separately using genuine captured images.
