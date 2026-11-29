@@ -164,3 +164,51 @@ The system returned:
 `C:\mpj-v0_44\mpj-v0_44\bin\mpjrun.bat`
 
 The result confirmed that the Windows Path configuration issue was resolved and that MPJ Express could be launched directly through Command Prompt.
+## MPJ Express Launcher and Library Verification
+
+After configuring the environment variables, the availability of the MPJ Express launcher and Java library was verified.
+
+### Launcher Verification
+
+Command:
+
+`where mpjrun.bat`
+
+Actual output:
+
+`C:\mpj-v0_44\mpj-v0_44\bin\mpjrun.bat`
+
+The mpjrun.bat script is responsible for launching MPJ Express applications on Windows. It processes execution parameters such as the number of processes, communication device and application class.
+
+### Library Verification
+
+Command:
+
+`dir "%MPJ_HOME%\lib\mpj.jar"`
+
+The command confirmed the presence of the mpj.jar library in the following directory:
+
+`C:\mpj-v0_44\mpj-v0_44\lib`
+
+The verified file size was 328,297 bytes.
+
+### Purpose of mpj.jar
+
+The mpj.jar library provides the Java classes and methods required for MPI communication, including:
+
+- MPI.Init()
+- MPI.Finalize()
+- MPI.COMM_WORLD.Rank()
+- MPI.COMM_WORLD.Size()
+- MPI.COMM_WORLD.Send()
+- MPI.COMM_WORLD.Recv()
+- MPI.COMM_WORLD.Scatter()
+- MPI.COMM_WORLD.Gather()
+
+The library was successfully integrated into the Eclipse Java project through the Java Build Path configuration.
+
+The associated log4j-1.2.11.jar dependency was also displayed under Referenced Libraries.
+
+### Verification Result
+
+The Java runtime, Java compiler, MPJ launcher, MPJ library and environment variables were successfully verified. The development environment was ready for parallel Java application implementation.
