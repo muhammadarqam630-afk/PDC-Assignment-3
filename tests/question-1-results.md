@@ -66,3 +66,17 @@ All four MPI ranks produced the expected numerical results. The application term
 
 The test confirmed successful integration of Java, Eclipse and MPJ Express.
 
+
+
+## Test 2: NIO Cluster Execution
+
+Command: `mpjrun.bat -np 4 -dev niodev HelloMPJ`
+
+| Rank | Expected | Observed |
+|---|---:|---:|
+| 0 | 20 | 20 |
+| 1 | 22 | 22 |
+| 2 | 24 | 24 |
+| 3 | 26 | 26 |
+
+Result: PASS for the application output. All four processes produced the expected values and stopped. Daemon-side exceptions are documented separately. The test used localhost.
