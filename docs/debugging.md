@@ -79,3 +79,8 @@ The selected Thread [1] displayed rank = 3, size = 4 and value = 13. Its expecte
 ## Step Into Operation
 
 At line 16, F5 enters doubleValue(value). The method returns number * 2. For rank 3, the expected parameter is 13. This operation permits inspection of the internal calculation before returning to main.
+
+
+## Step Return Operation
+
+F7 completes the current method and returns to its caller. After returning from doubleValue, an additional F6 may be needed to complete the assignment. For rank 3, the expected result is 26.
