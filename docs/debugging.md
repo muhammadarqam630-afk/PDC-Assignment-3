@@ -74,3 +74,8 @@ HelloMPJ was launched from Eclipse with debugging enabled on port 8000. A Remote
 ## Individual MPI Rank Inspection
 
 The selected Thread [1] displayed rank = 3, size = 4 and value = 13. Its expected result was 26. Java thread names therefore should not be assumed to match MPI ranks; the rank variable identifies the actual MPI process.
+
+
+## Step Into Operation
+
+At line 16, F5 enters doubleValue(value). The method returns number * 2. For rank 3, the expected parameter is 13. This operation permits inspection of the internal calculation before returning to main.
