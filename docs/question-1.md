@@ -67,4 +67,32 @@ The debugger JAR file was initially copied into the Eclipse plugins directory:
 
 
 After copying the file, Eclipse was launched and the Run Configurations window was inspected to verify whether the MPJExpress Application configuration was available.
+## Initial MPJ Debugger Recognition Issue
 
+During the initial debugger integration, the MPJExpress Application option was not displayed in the Eclipse Run Configurations window.
+
+The available configuration types included:
+
+- Java Application
+- Java Applet
+- JUnit
+- Maven Build
+- Gradle Task
+- Gradle Test
+- Launch Group
+
+However, the MPJExpress Application configuration was missing.
+
+### Investigation
+
+The Eclipse installation directory was inspected to verify that the debugger plugin had been copied correctly.
+
+The MPJ_Express_Debugger_1.0.0.jar file was present inside the plugins directory. Therefore, the problem was not caused by the absence of the downloaded plugin file.
+
+Possible causes included:
+
+- Eclipse plugin registration issues.
+- Outdated plugin cache information.
+- Compatibility differences between the legacy MPJ debugger and the newer Eclipse installation.
+
+The next troubleshooting step was to refresh the Eclipse plugin cache and use an alternative plugin installation directory before considering the installation of an older Eclipse version.
