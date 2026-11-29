@@ -84,3 +84,8 @@ At line 16, F5 enters doubleValue(value). The method returns number * 2. For ran
 ## Step Return Operation
 
 F7 completes the current method and returns to its caller. After returning from doubleValue, an additional F6 may be needed to complete the assignment. For rank 3, the expected result is 26.
+
+
+## Step Over Operation
+
+F6 executes the current statement without entering the called method. At line 16, rank 2 has value 12 and should obtain result 24. F5 enters a method, F7 returns from it, and F8 resumes normal execution. These procedures are distinct from the actual screenshots used to verify them.
