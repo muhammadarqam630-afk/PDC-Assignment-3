@@ -1,44 +1,46 @@
-Software	Your configuration
-
-Operating system	Windows 11
-
-Java	OpenJDK 17
-
-MPJ Express	0.44
-
-Eclipse	Your installed Eclipse version
-
-Debugger plugin	MPJ Express Debugger 1.0.0
-
-Git	2.56.0
+\# Software Installation and Environment Setup
 
 
 
-Java Installation Verification
+\## Software Prerequisites
 
 
 
-C:\\PDC-Assignment-3>java -version
-
-openjdk version "17.0.21.1" 2026-11-17
-
-OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
-
-OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+The following software components were configured to establish the development environment for the PDC assignment.
 
 
 
-C:\\PDC-Assignment-3>javac -version
+| Software | Version | Purpose |
 
-javac 17.0.21.1
+|---|---|---|
+
+| Windows | Windows 11, Build 26300.9974 | Operating system used for implementation. |
+
+| Java JDK | OpenJDK 17.0.21.1 | Compiles and executes Java applications. |
+
+| MPJ Express | 0.44 | Provides MPI-style communication functionality for Java. |
+
+| Eclipse IDE | 2026 release | Provides Java development and debugging tools. |
+
+| MPJ Express Debugger | 1.0.0 | Provides MPJ execution and remote debugging configurations in Eclipse. |
+
+| Git | 2.56.0.windows.2 | Maintains source code version history. |
+
+| GitHub | Online platform | Stores and manages the assignment repository. |
 
 
 
-C:\\PDC-Assignment-3>where javac
+\## Purpose of the Development Environment
 
-C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot\\bin\\javac.exe
 
-C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.12.101-hotspot\\bin\\javac.exe
 
-C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\javac.exe
+Java is used as the primary programming language. MPJ Express provides the required message-passing functions, while Eclipse provides an integrated environment for writing, executing and debugging Java applications.
+
+
+
+Git and GitHub are used to maintain version control, document implementation progress and preserve the history of meaningful changes.
+
+
+
+Microsoft MPI and Visual Studio will also be required for the native MPI implementation in Question 2. Their installation and configuration will be documented separately.
 
