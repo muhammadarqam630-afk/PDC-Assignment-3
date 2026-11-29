@@ -1,24 +1,24 @@
-\# PDC Lab Assignment 3
+# PDC Lab Assignment 3
 
 
 
-\## Course Information
+## Course Information
 
 
 
-\- University: Air University Kharian Campus
+- University: Air University Kharian Campus
 
-\- Course: Parallel and Distributed Computing Lab
+- Course: Parallel and Distributed Computing Lab
 
-\- Course Code: CS-426L
+- Course Code: CS-426L
 
-\- Semester: Fall 2026
+- Semester: Fall 2026
 
-\- Programming Language: Java
+- Programming Language: Java
 
 
 
-\## Introduction
+## Introduction
 
 
 
@@ -30,31 +30,31 @@ The assignment explores parallel application execution, debugging, cluster commu
 
 
 
-\## Assignment Objectives
+## Assignment Objectives
 
 
 
-\- Install and configure MPJ Express on Windows.
+- Install and configure MPJ Express on Windows.
 
-\- Integrate the MPJ Express debugger with Eclipse IDE.
+- Integrate the MPJ Express debugger with Eclipse IDE.
 
-\- Execute parallel Java applications using multicore mode.
+- Execute parallel Java applications using multicore mode.
 
-\- Perform local and remote debugging.
+- Perform local and remote debugging.
 
-\- Configure distributed-memory execution using MPJ daemons.
+- Configure distributed-memory execution using MPJ daemons.
 
-\- Explore niodev, hybdev and native communication devices.
+- Explore niodev, hybdev and native communication devices.
 
-\- Understand native MPI integration through JNI.
+- Understand native MPI integration through JNI.
 
-\- Implement point-to-point communication using Send and Recv.
+- Implement point-to-point communication using Send and Recv.
 
-\- Implement collective communication using Scatter and Gather.
+- Implement collective communication using Scatter and Gather.
 
-\- Maintain implementation documentation and version history using GitHub.
+- Maintain implementation documentation and version history using GitHub.
 
-\## Repository Structure
+## Repository Structure
 
 
 
