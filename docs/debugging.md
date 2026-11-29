@@ -64,3 +64,8 @@ The breakpoint allows the programmer to inspect the MPI rank, communicator size 
 
 This helps verify the independent calculations performed by the participating MPI ranks.
 
+
+
+## Local Application Debugging
+
+HelloMPJ was launched from Eclipse with debugging enabled on port 8000. A Remote Java Application configuration attached to localhost using Standard (Socket Attach). Several MPI rank threads stopped at line 16. Selecting a suspended HelloMPJ.main stack frame exposed its variables in the Debug Perspective.
