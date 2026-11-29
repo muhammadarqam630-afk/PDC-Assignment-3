@@ -26,3 +26,19 @@
 
 \- Implement collective communication.
 
+\## Repository Structure
+
+
+
+\- workspace/PDC\_Assignment3: Eclipse Java project
+
+\- docs: Technical documentation
+
+\- cluster: Cluster configuration
+
+\- native: Native MPI implementation
+
+\- screenshots: Practical evidence
+
+\- tests: Testing observations
+
