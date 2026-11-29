@@ -4,7 +4,9 @@
 
 \## Course Information
 
-\- University: Air University Kharian
+
+
+\- University: Air University Kharian Campus
 
 \- Course: Parallel and Distributed Computing Lab
 
@@ -12,33 +14,43 @@
 
 \- Semester: Fall 2026
 
+\- Programming Language: Java
+
+
+
+\## Introduction
+
+
+
+This assignment focuses on the practical implementation of parallel and distributed computing using MPI and MPJ Express. MPJ Express allows Java applications to execute multiple processes and exchange information through message-passing operations.
+
+
+
+The assignment explores parallel application execution, debugging, cluster communication, native MPI integration, point-to-point communication and collective communication.
+
 
 
 \## Assignment Objectives
 
-\- Configure MPJ Express with Eclipse.
-
-\- Perform multicore and distributed debugging.
-
-\- Explore MPI communication devices.
-
-\- Implement point-to-point communication.
-
-\- Implement collective communication.
-
-\## Repository Structure
 
 
+\- Install and configure MPJ Express on Windows.
 
-\- workspace/PDC\_Assignment3: Eclipse Java project
+\- Integrate the MPJ Express debugger with Eclipse IDE.
 
-\- docs: Technical documentation
+\- Execute parallel Java applications using multicore mode.
 
-\- cluster: Cluster configuration
+\- Perform local and remote debugging.
 
-\- native: Native MPI implementation
+\- Configure distributed-memory execution using MPJ daemons.
 
-\- screenshots: Practical evidence
+\- Explore niodev, hybdev and native communication devices.
 
-\- tests: Testing observations
+\- Understand native MPI integration through JNI.
+
+\- Implement point-to-point communication using Send and Recv.
+
+\- Implement collective communication using Scatter and Gather.
+
+\- Maintain implementation documentation and version history using GitHub.
 
