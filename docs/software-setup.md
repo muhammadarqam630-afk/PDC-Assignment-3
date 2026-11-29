@@ -44,3 +44,51 @@ Git and GitHub are used to maintain version control, document implementation pro
 
 Microsoft MPI and Visual Studio will also be required for the native MPI implementation in Question 2. Their installation and configuration will be documented separately.
 
+\## Java Installation Verification
+
+
+
+Java Development Kit 17 was selected for the implementation of MPJ Express applications.
+
+
+
+The Java runtime and compiler were verified through Windows Command Prompt using the following commands:
+
+
+
+\- `java -version`
+
+\- `javac -version`
+
+\- `where javac`
+
+
+
+The java -version command displays the installed Java runtime version. The javac -version command verifies the availability of the Java compiler. The where javac command can be used to locate the compiler executable.
+
+
+
+\### Verified Results
+
+
+
+\- Java runtime: OpenJDK 17.0.21.1
+
+\- Java compiler: javac 17.0.21.1
+
+\- Java architecture: 64-bit
+
+\- Java distribution: Eclipse Temurin
+
+
+
+The runtime and compiler were successfully detected through Command Prompt.
+
+
+
+Multiple Java versions were available in Eclipse, including Java 17, Java 21 and Java 25. Java 17 was selected for the assignment project to maintain consistency between the Eclipse development environment and Command Prompt execution.
+
+
+
+The existing Java 17 installation was registered in Eclipse, and the project compiler compliance level was configured accordingly.
+
