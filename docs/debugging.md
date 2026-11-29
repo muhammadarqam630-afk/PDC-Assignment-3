@@ -89,3 +89,14 @@ F7 completes the current method and returns to its caller. After returning from 
 ## Step Over Operation
 
 F6 executes the current statement without entering the called method. At line 16, rank 2 has value 12 and should obtain result 24. F5 enters a method, F7 returns from it, and F8 resumes normal execution. These procedures are distinct from the actual screenshots used to verify them.
+
+
+## Remote Multicore Debugging
+
+The application was launched externally from the Eclipse project's bin directory using:
+
+```cmd
+mpjrun.bat -np 4 -dev multicore -debug 8000 HelloMPJ
+```
+
+Eclipse attached using Remote MPJExpress Application, Multicore, localhost, port 8000. The selected rank displayed rank 2, size 4 and value 12 at line 16. Application output appeared in CMD rather than the Eclipse Console.
