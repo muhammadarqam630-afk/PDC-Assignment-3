@@ -79,3 +79,36 @@ The value is then multiplied by two through the doubleValue method.
 | 3 | 4 | 13 | 26 |
 
 Although all processes execute the same Java program, their individual rank values allow them to perform different calculations. This demonstrates the Single Program, Multiple Data programming model.
+## Command Prompt Compilation and Execution
+
+The HelloMPJ application was compiled and executed independently of the Eclipse launcher using Windows Command Prompt.
+
+### Navigate to the Project
+
+```cmd
+cd /d "C:\PDC-Assignment-3\workspace\PDC_Assignment3"
+```
+
+### Compile with Debugging Information
+
+```cmd
+javac -g -cp "%MPJ_HOME%\lib\mpj.jar" -d bin src\HelloMPJ.java
+```
+
+### Command Explanation
+
+- javac: Invokes the Java compiler.
+- -g: Includes debugging information and local variable information.
+- -cp: Specifies the external Java classpath.
+- mpj.jar: Provides the MPI library.
+- -d bin: Specifies the destination directory for compiled classes.
+- src\HelloMPJ.java: Identifies the Java source file.
+
+### Execute the Application
+
+```cmd
+cd bin
+mpjrun.bat -np 4 -dev multicore HelloMPJ
+```
+
+The compiled application was successfully launched through the MPJ runtime. External execution with debugging enabled was also verified during the remote debugging exercise.
