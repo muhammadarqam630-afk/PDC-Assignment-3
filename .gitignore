@@ -1,0 +1,32 @@
+# Eclipse workspace metadata
+.metadata/
+.recommenders/
+
+# Compiled Java files
+bin/
+*.class
+
+# Java libraries
+*.jar
+
+# Runtime logs
+*.log
+logs/
+
+# Visual Studio generated files
+.vs/
+Debug/
+Release/
+x64/
+*.obj
+*.pdb
+*.exe
+*.dll
+*.user
+
+# MPJ temporary configuration
+mpjdev.conf
+
+# Temporary files
+*.tmp
+Thumbs.db
