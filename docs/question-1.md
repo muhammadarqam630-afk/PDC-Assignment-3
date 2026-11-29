@@ -179,3 +179,23 @@ The MPJ Express library was integrated into the Eclipse Java project to provide 
 The mpj.jar and its associated log4j-1.2.11.jar dependency appeared under Referenced Libraries.
 
 Successful integration allowed the Java application to import mpi.MPI and access the MPJ communication methods.
+## Java Version Compatibility
+
+The initial Eclipse project was configured to use Java 25, while Windows Command Prompt was using Java 17.
+
+To maintain consistency between Eclipse compilation and external MPJ execution, Java 17 was selected for the project.
+
+### Configuration Procedure
+
+1. Open Window > Preferences.
+2. Navigate to Java > Installed JREs.
+3. Select the existing Java 17 installation.
+4. Open the properties of PDC_Assignment3.
+5. Select Java Build Path > Libraries.
+6. Edit the JRE System Library.
+7. Select the Java 17 installation.
+8. Open Java Compiler settings.
+9. Configure compiler compliance level 17.
+10. Apply the changes and rebuild the project.
+
+Java 17 was subsequently used successfully for compiling, executing and debugging MPJ Express applications.
