@@ -86,3 +86,11 @@ Generated Java class files, temporary logs, Eclipse workspace metadata and compi
 
 Development is maintained on the arqam/assignment-3 branch to keep implementation changes separate from the main branch.
 
+## Instructor navigation
+
+- [Assignment index](docs/assignment-index.md)
+- [Quick start](docs/quick-start.md)
+- [Native rebuild](docs/rebuild-native.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Regression evidence procedure](docs/regression-evidence.md)
+- [Submission checklist](docs/submission-checklist.md)
