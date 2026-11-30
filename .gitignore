@@ -30,3 +30,5 @@ mpjdev.conf
 # Temporary files
 *.tmp
 Thumbs.db
+# Locally imported third-party MPJ source
+/native/source/
