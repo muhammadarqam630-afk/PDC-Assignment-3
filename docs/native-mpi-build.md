@@ -1,0 +1,4 @@
+# Native MPI build
+Install Java 17 x64, Microsoft MPI runtime and SDK, and Visual Studio C++ desktop tools. Obtain MPJ Express 0.44 from its upstream distribution and copy the six C files and seven headers from src/mpjdev/natmpjdev/lib into native/source. Preserve upstream notices and verify redistribution terms before publishing those files.
+Open the native Visual Studio project. Select Release x64 and Dynamic Library. Include JAVA_HOME/include, JAVA_HOME/include/win32, MSMPI_INC and native/source. Disable precompiled headers and compile as C. Link msmpi.lib using MSMPI_LIB64. Build and copy nativempjdev.dll to MPJ_HOME/lib after backing up any existing DLL.
+The observed build succeeded with warnings C4244, C4267, C4101 and C4715; successful execution does not establish that every native function is safe.
