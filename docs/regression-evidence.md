@@ -1,0 +1,3 @@
+# Recorded regression evidence
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File tests/capture-device-evidence.ps1 -Device multicore` from the repository root. Repeat for niodev, native and hybdev after preparing their prerequisites. Each run records the tested Git revision, UTC timestamp, exit status and actual runner output. Failed tests do not create a passing record. Review the generated Markdown before committing; never edit failures into passes. The four records describe different runtime configurations, not historical development milestones. See [cross-device testing](cross-device-testing.md).
