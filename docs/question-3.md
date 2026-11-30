@@ -1,0 +1,3 @@
+# Question 3: Point-to-point messaging
+MPI.Init prepares the environment, communication and computation follow, and MPI.Finalize releases MPI resources. Rank identifies the caller; Size gives communicator membership count. COMM_WORLD contains the initial group, COMM_SELF contains the caller, and COMM_NULL denotes an invalid communicator.
+PingPong uses two ranks. Rank 0 sends its counter using tag 100 and receives the reply using tag 101. Rank 1 receives, increments and sends the reply before checking the threshold. Both finish at 10. Matching source, destination, tag and datatype prevent unmatched receives in this protocol. Collective calls instead require participation by the communicator group.
